@@ -1,0 +1,83 @@
+h1 {
+  color: #000;
+  text-align: center;
+}
+body {
+  font-family: "Comic Relief", cursive;
+
+}
+
+img{
+display: block;
+  margin-left: auto;
+  margin-right: auto;
+  
+  /* Tus propiedades anteriores */
+  width: 30%;
+  height: auto; /* Cambiado a auto para evitar que se distorsione */
+  margin-bottom: 20px; /* Un poco de espacio opcional con el contenido de abajo */
+}
+
+.main_grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding-left: 100px;
+  padding-right: 100px;
+  gap: 100px;
+}
+
+.formulario_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #96c47b;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 1);
+}
+
+.formulario_grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.formulario_description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.promedio_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #88e789;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 1);
+  padding: 30px;
+  word-wrap: break-word; /* Fuerza a romper palabras si son ridículamente largas */
+  overflow-wrap: break-word;
+}
+
+.promedio_grid {
+  transition: background-color 0.3s ease; /* Hace que el cambio de color sea suave */
+}
+
+/* Esta es la clase que se activará con JavaScript */
+.grid-activo {
+  background-color: #f0f4f8; /* El nuevo color de fondo (un gris/azul claro) */
+border-radius: 25px;
+width: 80%;
+height: 40%;
+padding: 30px;;
+
+}
+
+.promedio_description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}

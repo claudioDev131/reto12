@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Reto 12</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <img src="resources/Gemini_Generated_Image_yqey2gyqey2gyqey.png" alt="logo">
+    <main class="main_grid">
+      <section class="formulario_container">
+        <form class="formulario_grid" action="/enviar-datos" method="POST">
+          <div class="formulario_description">
+            <label for="nombre_completo">Nombre Completo</label>
+            <input
+              type="text"
+              id="nombre_completo"
+              name="nombre_completo"
+              placeholder="Ingresa tu nombre completo"
+            />
+          </div>
+
+          <div class="formulario_description">
+            <label for="fecha_nacimiento">Fecha de Nacimiento</label>
+            <input
+              type="date"
+              id="fecha_nacimiento"
+              name="fecha_nacimiento"
+              placeholder="Ingresa tu fecha de nacimiento"
+            />
+          </div>
+
+          <div class="formulario_description">
+            <label for="altura">Altura</label>
+            <input
+              type="number"
+              id="altura"
+              name="altura"
+              placeholder="Ingresa tu altura actual"
+            />
+          </div>
+
+          <div class="formulario_description">
+            <label for="peso">Peso</label>
+            <input
+              type="number"
+              id="peso"
+              name="peso"
+              placeholder="Ingresa tu peso actual"
+            />
+          </div>
+
+          <div class="formulario_description">
+            <label for="genero">Genero</label>
+            <input
+              type="text"
+              id="genero"
+              name="genero"
+              placeholder="Ingresa tu genero"
+            />
+          </div>
+
+          <div class="formulario_description">
+            <label for="email">Correo Electronico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Ingresa tu correo electronico"
+            />
+          </div>
+
+          <div class="formulario_description">
+            <button id="envio_datos" type="button">Envio de Datos</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="promedio_container">
+        <h2>Datos</h2>
+        <div class="promedio_grid">
+          <div class="promedio_description">
+            <label id="nombre">...</label>
+
+            <label id="imc">...</label>
+
+            <label id="cal_fecha_nac">...</label>
+
+            <label id="dieta">...</label>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
