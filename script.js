@@ -19,8 +19,8 @@ let valor_imc = 0;
 
 // 3. Funciones
 function calculo_imc() {
-  const altura_imc = parseFloat(altura.value);
-  const peso_imc = parseFloat(peso.value);
+  const altura_imc = altura.value;
+  const peso_imc = peso.value;
 
   valor_imc = peso_imc / (altura_imc * altura_imc);
   return valor_imc;
@@ -98,7 +98,8 @@ function imprimir_datos(imc_valor, nombre_valor, edad_valor, dieta_valor) {
 }
 
 // 4. Eventos
-envio_datos.addEventListener("click", () => {
+envio_datos.addEventListener("submit", (event) => {
+  event.preventDefault();
   const resultado_edad = calcular_edad();
   const resultado_imc = calculo_imc();
   const resultado_nombre = mostrar_nombre();

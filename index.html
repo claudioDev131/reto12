@@ -13,10 +13,13 @@
     />
   </head>
   <body>
-    <img src="resources/Gemini_Generated_Image_yqey2gyqey2gyqey.png" alt="logo">
+    <img
+      src="resources/Gemini_Generated_Image_yqey2gyqey2gyqey.png"
+      alt="logo"
+    />
     <main class="main_grid">
       <section class="formulario_container">
-        <form class="formulario_grid" action="/enviar-datos" method="POST">
+        <form class="formulario_grid">
           <div class="formulario_description">
             <label for="nombre_completo">Nombre Completo</label>
             <input
@@ -44,8 +47,12 @@
               id="altura"
               name="altura"
               placeholder="Ingresa tu altura actual"
+              required
+              min="50"
+              max="250"
+              placeholder="175"
             />
-          </div>
+            </div>
 
           <div class="formulario_description">
             <label for="peso">Peso</label>
@@ -78,7 +85,7 @@
           </div>
 
           <div class="formulario_description">
-            <button id="envio_datos" type="button">Envio de Datos</button>
+            <button id="envio_datos" type="submit">Envio de Datos</button>
           </div>
         </form>
       </section>
@@ -94,7 +101,7 @@
             <label id="cal_fecha_nac">...</label>
 
             <label id="dieta">...</label>
-          </div>
+            
         </div>
       </section>
     </main>
